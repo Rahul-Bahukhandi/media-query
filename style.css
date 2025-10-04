@@ -1,0 +1,120 @@
+/* Base reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333;
+  padding: 15px 20px;
+  color: white;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* Hide checkbox */
+.toggle-checkbox {
+  display: none;
+}
+
+.content {
+  padding: 20px;
+  text-align: center;
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+}
+.content p {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+/* MEDIA QUERY: 1080px and below */
+@media (max-width: 1080px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #444;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 200px;
+    border-radius: 8px;
+    padding: 10px 0;
+  }
+
+  .nav-links li {
+    padding: 10px 20px;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .content img {
+    width: 80%;
+  }
+  .content p {
+    font-size: 1rem;
+    padding: 0 10px;
+    text-align: justify;
+
+  }
+
+  /* Show menu when checkbox is checked */
+  .toggle-checkbox:checked + .hamburger + .nav-links {
+    display: flex;
+  }
+
+}
+
+/* MEDIA QUERY: 680px and below */
+@media (max-width: 680px) {
+  .nav-links {
+    width: 100%;
+    right: 0;
+    left: 0;
+  }
+
+  .nav-links li {
+    text-align: center;
+  }
+
+    .content img {
+        width: 100%;
+        height: auto;
+    }
+
+}
